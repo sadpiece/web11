@@ -4,7 +4,7 @@ let cheapHighlighted = false;
 
 $(document).ready(function () {
   // Завантаження даних із JSON-файлу
-  $.getJSON("data/products.json", function (data) {
+  $.getJSON("products.json", function (data) {
     allProducts = data;
     fillBrandFilter(allProducts);
     renderProducts(allProducts);
