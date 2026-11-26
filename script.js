@@ -9,11 +9,11 @@ $(document).ready(function () {
     fillBrandFilter(allProducts);
     renderProducts(allProducts);
   }).fail(function () {
-    $("#countInfo").text("Помилка завантаження data/products.json. Запустіть сторінку через Live Server.");
+    $("#countInfo").text("Помилка завантаження products.json");
     $("#countInfo").css("color", "#c0392b");
   });
 
-  // Пошук при натисканні кнопки або введенні тексту
+  // Пошук
   $("#searchForm").submit(function (event) {
     event.preventDefault();
     applyFilters();
@@ -42,7 +42,7 @@ $(document).ready(function () {
     applyFilters();
   });
 
-  // Показ / приховування форми додавання товару (slideToggle)
+  // Показ / приховування форми додавання товару
   $("#toggleAddBtn").click(function (event) {
     event.preventDefault();
     $("#addFormBox").slideToggle(300);
