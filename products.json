@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Мультиварка Tefal Spheric Bowl",
+    "brand": "Tefal",
+    "price": 4599,
+    "image": "images/tefal1.jpg",
+    "power": "750 Вт",
+    "volume": "5 л",
+    "description": "Сферична чаша з антипригарним покриттям, 45 програм приготування та таймер відкладеного старту."
+  },
+  {
+    "id": 2,
+    "name": "Мультиварка Philips All-in-One",
+    "brand": "Philips",
+    "price": 5299,
+    "image": "images/philips1.jpg",
+    "power": "1000 Вт",
+    "volume": "5 л",
+    "description": "Приготування під тиском, автоматичний контроль температури та функція підтримки тепла."
+  },
+  {
+    "id": 3,
+    "name": "Мультиварка Moulinex Simply Cook",
+    "brand": "Moulinex",
+    "price": 3499,
+    "image": "images/moulinex.jpg",
+    "power": "750 Вт",
+    "volume": "5 л",
+    "description": "Просте електронне керування, 12 автоматичних програм та знімна кришка для зручного миття."
+  },
+  {
+    "id": 4,
+    "name": "Мультиварка-скороварка Bosch Pro",
+    "brand": "Bosch",
+    "price": 4199,
+    "image": "images/bosch.jpg",
+    "power": "900 Вт",
+    "volume": "5 л",
+    "description": "Режим скороварки, міцна антипригарна чаша та книга рецептів у комплекті."
+  },
+  {
+    "id": 5,
+    "name": "Мультиварка-скороварка Panasonic Smart",
+    "brand": "Panasonic",
+    "price": 2899,
+    "image": "images/panasonic.jpg",
+    "power": "850 Вт",
+    "volume": "4.5 л",
+    "description": "Компактна модель із базовими програмами для каш, супів, тушкування та випічки."
+  },
+  {
+    "id": 6,
+    "name": "Мультиварка Redmond MasterChef",
+    "brand": "Redmond",
+    "price": 3199,
+    "image": "images/redmond.jpg",
+    "power": "860 Вт",
+    "volume": "5 л",
+    "description": "Можливість ручного налаштування температури та часу прямо під час приготування."
+  },
+  {
+    "id": 7,
+    "name": "Скороварка Tefal Ultimate",
+    "brand": "Tefal",
+    "price": 8999,
+    "image": "images/tefal2.jpg",
+    "power": "1200 Вт",
+    "volume": "6 л",
+    "description": "Потужна скороварка з великою чашею та 45 програмами для швидкого приготування."
+  },
+  {
+    "id": 8,
+    "name": "Мультиварка Rotex Standard",
+    "brand": "Rotex",
+    "price": 2199,
+    "image": "images/rotex.jpg",
+    "power": "700 Вт",
+    "volume": "5 л",
+    "description": "Доступна модель для щоденного приготування з функцією відкладеного старту."
+  },
+  {
+    "id": 9,
+    "name": "Мультиварка Gorenje ChefTouch",
+    "brand": "Gorenje",
+    "price": 3799,
+    "image": "images/gorenje.jpg",
+    "power": "860 Вт",
+    "volume": "5 л",
+    "description": "Сенсорна панель керування, 17 програм та рівномірний 3D-нагрів чаші."
+  },
+  {
+    "id": 10,
+    "name": "Мультиварка Polaris Evo",
+    "brand": "Polaris",
+    "price": 4899,
+    "image": "images/polaris.jpg",
+    "power": "900 Вт",
+    "volume": "5 л",
+    "description": "Керамічне покриття чаші, режим приготування йогурту та підтримка температури до 24 годин."
+  },
+  {
+    "id": 11,
+    "name": "Мультиварка Yummy Classic",
+    "brand": "Yummy",
+    "price": 1599,
+    "image": "images/yummy.jpg",
+    "power": "700 Вт",
+    "volume": "4 л",
+    "description": "Бюджетна мультиварка з базовим набором режимів та простим дисплеєм."
+  },
+  {
+    "id": 12,
+    "name": "Мультиварка-скороварка Russell Hobbs Family",
+    "brand": "Russell Hobbs",
+    "price": 3299,
+    "image": "images/RussellHobbs.jpg",
+    "power": "900 Вт",
+    "volume": "5.5 л",
+    "description": "Збільшена чаша для всієї родини, корпус із нержавіючої сталі та автопідігрів."
+  }
+]

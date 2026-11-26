@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог товарів</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  </head>
+
+  <body>
+    <div class="main">
+      <!-- Навігація -->
+      <ul id="nav" class="menu">
+        <li class="logo">
+          <a href="index.html" title="На головну">
+            <img src="images/logo.jpg" alt="Логотип" />
+          </a>
+        </li>
+        <li><a href="index.html">Каталог товарів</a></li>
+        <li><a href="#" id="toggleAddBtn" class="auth-link">Додати товар</a></li>
+      </ul>
+
+      <!-- Основний контент -->
+      <div class="content">
+        <h1 class="page-title">Мультиварки та скороварки (JSON + jQuery)</h1>
+
+        <!-- Форма додавання нового товару (прихована за замовчуванням) -->
+        <div id="addFormBox" class="add-box">
+          <h2>Додати новий товар</h2>
+          <form id="addProductForm">
+            <div class="add-grid">
+              <div class="form-group">
+                <label for="newName">Назва товару:</label>
+                <input type="text" id="newName" placeholder="Наприклад: Мультиварка Tefal..." />
+              </div>
+
+              <div class="form-group">
+                <label for="newBrand">Виробник:</label>
+                <input type="text" id="newBrand" placeholder="Наприклад: Tefal" />
+              </div>
+
+              <div class="form-group">
+                <label for="newPrice">Ціна (грн):</label>
+                <input type="number" id="newPrice" placeholder="Наприклад: 3999" />
+              </div>
+
+              <div class="form-group">
+                <label for="newPower">Потужність:</label>
+                <input type="text" id="newPower" placeholder="Наприклад: 850 Вт" />
+              </div>
+
+              <div class="form-group">
+                <label for="newVolume">Об'єм чаші:</label>
+                <input type="text" id="newVolume" placeholder="Наприклад: 5 л" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="newDesc">Короткий опис:</label>
+              <textarea id="newDesc" rows="2" placeholder="Короткий опис характеристик..."></textarea>
+            </div>
+
+            <p id="addError" class="error"></p>
+            <button type="submit" class="btn">Зберегти товар</button>
+            <button type="button" id="cancelAddBtn" class="btn btn-dark">Скасувати</button>
+          </form>
+        </div>
+
+        <!-- Пошук, фільтрація та сортування -->
+        <div class="filter-bar">
+          <form id="searchForm" class="search-form">
+            <input type="text" id="searchInput" placeholder="Пошук за назвою товару..." />
+            <button type="submit" class="btn">Знайти</button>
+          </form>
+
+          <div class="filter-form">
+            <label for="brandFilter">Виробник:</label>
+            <select id="brandFilter">
+              <option value="all">Усі виробники</option>
+            </select>
+
+            <label for="sortPrice">Ціна:</label>
+            <select id="sortPrice">
+              <option value="default">За замовчуванням</option>
+              <option value="asc">Від дешевших</option>
+              <option value="desc">Від дорожчих</option>
+            </select>
+
+            <button type="button" id="resetBtn" class="btn btn-dark">Скинути</button>
+          </div>
+        </div>
+
+        <!-- Панель інформації та швидких дій -->
+        <div class="info-bar">
+          <p id="countInfo">Завантаження даних...</p>
+          <button type="button" id="highlightCheapBtn" class="btn-small">
+            Підсвітити товари до 3500 грн
+          </button>
+        </div>
+
+        <!-- Сітка товарів -->
+        <div id="productList" class="photorow"></div>
+        <p id="noResults" class="no-results">За вашим запитом товарів не знайдено.</p>
+      </div>
+
+      <!-- Футер -->
+      <div class="footer">© 2026 Грінченко Д.О.</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
